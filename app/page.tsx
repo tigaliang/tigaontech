@@ -13,6 +13,18 @@ export default function Page() {
       <p className="mb-4">
         {`In recent years, I've been exploring AI and AI applications, bringing my mobile development and security expertise to the rapidly evolving field of artificial intelligence. I'm particularly interested in how AI can enhance mobile experiences and security solutions.`}
       </p>
+      <p className="mb-4">
+        {`I'm also passionate about developing tech solutions for physics education, inspired by my wife's work as a physics teacher at `}
+        <a 
+          href="https://ypphy.me" 
+          target="_blank" 
+          rel="noopener noreferrer"
+          className="text-blue-600 hover:text-blue-800 dark:text-blue-400 dark:hover:text-blue-300 underline"
+        >
+          ypphy.me
+        </a>
+        {`. I believe technology can revolutionize how we teach and learn physics, making complex concepts more accessible and engaging through innovative mobile and web applications.`}
+      </p>
     </section>
   )
 }
