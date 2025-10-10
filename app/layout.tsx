@@ -15,6 +15,19 @@ export const metadata: Metadata = {
     template: '%s | Tiga on Tech',
   },
   description: 'Staff Software Engineer at Airbnb, formerly at Tencent. ~10 years in Android development covering Apps, Android Framework and Linux Kernel. Exploring AI applications and tech solutions for physics education, inspired by ypphy.me.',
+  icons: {
+    icon: [
+      { url: '/favicon-16x16.png', sizes: '16x16', type: 'image/png' },
+      { url: '/favicon-32x32.png', sizes: '32x32', type: 'image/png' },
+      { url: '/favicon.ico', sizes: 'any' }
+    ],
+    apple: [
+      { url: '/apple-touch-icon.png', sizes: '192x192', type: 'image/png' }
+    ],
+    other: [
+      { url: '/android-chrome-512x512.png', sizes: '512x512', type: 'image/png' }
+    ]
+  },
   openGraph: {
     title: 'Tiga on Tech',
     description: 'Staff Software Engineer at Airbnb, formerly at Tencent. ~10 years in Android development covering Apps, Android Framework and Linux Kernel. Exploring AI applications and tech solutions for physics education, inspired by ypphy.me.',
