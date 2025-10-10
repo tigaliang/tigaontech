@@ -1,42 +1,16 @@
-# Portfolio Blog Starter
+## About This Blog
 
-This is a porfolio site template complete with a blog. Includes:
+Welcome to my personal blog and portfolio! I'm a Software Engineer at Airbnb, formerly at Tencent, with over a decade of experience in Android development. I focus on mobile app development, framework work, and the Android Linux kernel, with a particular interest in software security.
 
-- MDX and Markdown support
-- Optimized for SEO (sitemap, robots, JSON-LD schema)
-- RSS Feed
-- Dynamic OG images
-- Syntax highlighting
-- Tailwind v4
-- Vercel Speed Insights / Web Analytics
-- Geist font
+**Connect with me:** [LinkedIn](https://www.linkedin.com/in/tiga-liang-882a97131)
 
-## Demo
+## Development
 
-https://portfolio-blog-starter.vercel.app
-
-## How to Use
-
-You can choose from one of the following two methods to use this repository:
-
-### One-Click Deploy
-
-Deploy the example using [Vercel](https://vercel.com?utm_source=github&utm_medium=readme&utm_campaign=vercel-examples):
-
-[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/vercel/examples/tree/main/solutions/blog&project-name=blog&repository-name=blog)
-
-### Clone and Deploy
-
-Execute [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app) with [pnpm](https://pnpm.io/installation) to bootstrap the example:
+To run this blog locally:
 
 ```bash
-pnpm create next-app --example https://github.com/vercel/examples/tree/main/solutions/blog blog
+yarn install
+yarn dev
 ```
 
-Then, run Next.js in development mode:
-
-```bash
-pnpm dev
-```
-
-Deploy it to the cloud with [Vercel](https://vercel.com/templates) ([Documentation](https://nextjs.org/docs/app/building-your-application/deploying)).
+Then open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
