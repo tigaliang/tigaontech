@@ -2,7 +2,7 @@ import { BlogPosts } from 'app/components/posts'
 
 export const metadata = {
   title: 'Blog',
-  description: 'Read my thoughts on Android development, software security, and technology.',
+  description: 'Read my thoughts on Android development, mobile security, Linux kernel, AI applications, and technology leadership.',
 }
 
 export default function Page() {

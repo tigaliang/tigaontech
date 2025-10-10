@@ -14,10 +14,10 @@ export const metadata: Metadata = {
     default: 'Tiga on Tech',
     template: '%s | Tiga on Tech',
   },
-  description: 'Software Engineer at Airbnb, formerly at Tencent. Android developer with over a decade of experience, focusing on mobile app development, framework work, and software security.',
+  description: 'Staff Software Engineer at Airbnb, formerly at Tencent. ~10 years in Android development covering Apps, Android Framework and Linux Kernel. Currently exploring AI and AI applications, bringing mobile development and security expertise to artificial intelligence.',
   openGraph: {
     title: 'Tiga on Tech',
-    description: 'Software Engineer at Airbnb, formerly at Tencent. Android developer with over a decade of experience, focusing on mobile app development, framework work, and software security.',
+    description: 'Staff Software Engineer at Airbnb, formerly at Tencent. ~10 years in Android development covering Apps, Android Framework and Linux Kernel. Currently exploring AI and AI applications, bringing mobile development and security expertise to artificial intelligence.',
     url: baseUrl,
     siteName: 'Tiga on Tech',
     locale: 'en_US',
