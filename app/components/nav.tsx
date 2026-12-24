@@ -4,8 +4,8 @@ const navItems = {
   '/': {
     name: 'Home',
   },
-  '/blog': {
-    name: 'Blog',
+  '/archive': {
+    name: 'Archive',
   },
   '/projects': {
     name: 'Projects',

@@ -1,0 +1,49 @@
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr));
+  gap: 2rem 1.5rem;
+}
+
+.card {
+  position: relative;
+}
+
+.preview {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  aspect-ratio: 16 / 9;
+  border-radius: 0.75rem;
+  overflow: clip;
+  background: #f4f4f5;
+}
+
+.preview img {
+  inline-size: 100%;
+  block-size: 100%;
+  object-fit: contain;
+}
+
+.preview[data-project='animg'] {
+  background: #03212e;
+}
+
+.preview[data-project='xiamical'] {
+  background: linear-gradient(90deg, #f5f6ee, #e4ebe3);
+}
+
+.link {
+  text-decoration-line: underline;
+  text-decoration-color: transparent;
+  text-underline-offset: 0.2em;
+}
+
+.link:is(:hover, :focus-visible) {
+  text-decoration-color: currentColor;
+}
+
+.link::after {
+  position: absolute;
+  inset: 0;
+  content: '';
+}

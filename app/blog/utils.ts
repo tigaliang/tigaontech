@@ -8,6 +8,12 @@ type Metadata = {
   image?: string
 }
 
+export type BlogPost = {
+  metadata: Metadata
+  slug: string
+  content: string
+}
+
 function parseFrontmatter(fileContent: string) {
   let frontmatterRegex = /---\s*([\s\S]*?)\s*---/
   let match = frontmatterRegex.exec(fileContent)
@@ -35,7 +41,7 @@ function readMDXFile(filePath) {
   return parseFrontmatter(rawContent)
 }
 
-function getMDXData(dir) {
+function getMDXData(dir): BlogPost[] {
   let mdxFiles = getMDXFiles(dir)
   return mdxFiles.map((file) => {
     let { metadata, content } = readMDXFile(path.join(dir, file))
@@ -51,6 +57,13 @@ function getMDXData(dir) {
 
 export function getBlogPosts() {
   return getMDXData(path.join(process.cwd(), 'app', 'blog', 'posts'))
+}
+
+export function getBlogPostsNewestFirst() {
+  return getBlogPosts().sort((a, b) =>
+    Date.parse(b.metadata.publishedAt) - Date.parse(a.metadata.publishedAt) ||
+    a.slug.localeCompare(b.slug)
+  )
 }
 
 export function formatDate(date: string, includeRelative = false) {
